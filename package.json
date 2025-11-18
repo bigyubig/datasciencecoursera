@@ -1,0 +1,26 @@
+{
+  "name": "dnaxcat-town",
+  "version": "1.3.0",
+  "description": "DNAXCAT Town - A 2D social building game with MeowCoin economy, UGC furniture, and plot trading",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 8080 -o",
+    "build": "echo 'No build step required - static files'",
+    "test": "echo 'Tests coming soon'"
+  },
+  "keywords": [
+    "phaser3",
+    "game",
+    "social",
+    "meowcoin",
+    "ugc"
+  ],
+  "author": "DNAXCAT Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.4"
+  }
+}

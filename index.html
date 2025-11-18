@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DNAXCAT Town - MeowCoin Edition v1.3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+        }
+        #game-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100vw;
+            height: 100vh;
+        }
+        #loading {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            text-align: center;
+            z-index: 1000;
+        }
+        .spinner {
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            border-top: 4px solid white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        canvas {
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container">
+        <div id="loading">
+            <div class="spinner"></div>
+            <p>Loading DNAXCAT Town...</p>
+        </div>
+    </div>
+
+    <!-- Phaser 3 from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+
+    <!-- Supabase from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Game Configuration -->
+    <script src="js/config.js"></script>
+
+    <!-- Core Modules -->
+    <script src="js/core/GridPlacer.js"></script>
+    <script src="js/core/SupabaseAdapter.js"></script>
+    <script src="js/core/ChatManager.js"></script>
+
+    <!-- UI Components -->
+    <script src="js/ui/HUD.js"></script>
+    <script src="js/ui/DialogManager.js"></script>
+
+    <!-- Game Scenes -->
+    <script src="js/scenes/BootScene.js"></script>
+    <script src="js/scenes/TownScene.js"></script>
+    <script src="js/scenes/HouseScene.js"></script>
+    <script src="js/scenes/ShopScene.js"></script>
+    <script src="js/scenes/ProfileScene.js"></script>
+    <script src="js/scenes/CreatorScene.js"></script>
+    <script src="js/scenes/MarketScene.js"></script>
+
+    <!-- Main Game Entry -->
+    <script src="js/main.js"></script>
+</body>
+</html>
